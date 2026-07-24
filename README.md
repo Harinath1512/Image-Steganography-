@@ -135,17 +135,7 @@ The application uses **Least Significant Bit (LSB) Steganography**.
 
 ![Output](output.png)
 
-Example:
 
-```
-screenshots/
-│
-├── home.png
-├── encode.png
-└── decode.png
-```
-
----
 
 ## 📦 Requirements
 
