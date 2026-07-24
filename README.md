@@ -109,31 +109,31 @@ The application uses **Least Significant Bit (LSB) Steganography**.
 
 ### 🏠 Home Screen
 
-![Home](screenshots/home.png)
+![Home](home.png)
 
 ### 🔐 Encode Screen
 
-![Encode](screenshots/encode.png)
+![Encode](encode.png)
 
 ### 🖼️ Selected Image
 
-![Selected Image](screenshots/selected_image.png)
+![Selected Image](cat.png)
 
 ### ✍️ Enter Secret Message
 
-![Message](screenshots/message.png)
+![Message](message.png)
 
 ### 💾 Save Encoded Image
 
-![Save](screenshots/save.png)
+![Save](save.png)
 
 ### 🔓 Decode Screen
 
-![Decode](screenshots/decode.png)
+![Decode](decode.png)
 
 ### 📄 Hidden Message Output
 
-![Output](screenshots/output.png)
+![Output](output.png)
 
 Example:
 
